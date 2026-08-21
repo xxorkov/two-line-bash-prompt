@@ -1,0 +1,8 @@
+{
+  "color_time": "244",
+  "color_dir": "39",
+  "color_branch": "35",
+  "time_format": "%H:%M:%S",
+  "max_dir_chars": 40,
+  "show_git": true
+}
